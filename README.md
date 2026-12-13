@@ -69,3 +69,4 @@ Yes. Samples stay in your library, so you can drag the same recording into as ma
 Tal Sampler is a Windows application. Windows is a trademark of Microsoft Corporation. All other product names and trademarks belong to their respective owners.
 
 <!-- m:e608c83296 -->
+
